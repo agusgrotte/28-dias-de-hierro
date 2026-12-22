@@ -20,6 +20,7 @@ Si se conecta al proyecto que ya existe, la portada actual (`/`) se reemplaza po
 - **Precios y links de pago (Whop):** buscar `PRECIOS` y `CHECKOUT`. Hay que cambiarlos en los cuatro HTML.
 - **Píxel de Meta:** en `recluta.html` y `recluta/oferta.html`, poner el ID en `const PIXEL=''`. `index.html` y `es.html` todavía no lo tienen.
 - **Titular según el anuncio:** agregar al link `?a=edad`, `lunes`, `gimnasio`, `trabajo`, `vuelta`, `constancia` o `comida`.
+- **Fotos de la landing:** están en `img/l`. Hay que subir la carpeta completa, no solo el HTML.
 - **Reseñas:** en `index.html` y `es.html` están ocultas hasta confirmar que son de compradores reales. Para mostrarlas, buscar `id="resenas" hidden` y borrar `hidden`.
 
 Después de publicar, abrir los botones de pago y comprobar que cada uno lleve al producto correcto.
